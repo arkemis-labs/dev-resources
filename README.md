@@ -1,3 +1,12 @@
+<h1 align="center">📣 Arkemis Dev Resources</h1>
+
+<p align="center">A curated collection of the best resources for developers — by <a href="https://arkemis.it">Arkemis</a></p>
+
+<img width="1000" height="913" alt="Arkemis - Dev resourse" src="https://github.com/user-attachments/assets/d7cf301e-7548-4836-b336-2b74e6796060" />
+
+
+---
+
 ## 🗞️ Developer News & Community Sources
 | Source | Focus | Notes |
 |---------|--------|-------|
