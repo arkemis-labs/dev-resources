@@ -60,9 +60,9 @@
 | [Computerphile](https://www.youtube.com/@Computerphile) | Computer science, academic topics | Accessible explanations of CS theory |
 | [Dreams of Code](https://www.youtube.com/@dreamsofcode) | Software, productivity, golang | Go, deployment and tools explanations |
 | [Fireship](https://www.youtube.com/@Fireship) | Tech news | Short tech news videos to keep you updated |
-| JavaScript Mastery | Web development, React, Next.js | Project-based tutorials to master modern web development |
-| ByteGrad | Next.js, frontend, best practices | Clean, structured tutorials and professional frontend techniques |
-| Web Dev Cody | Frontend, React, development tips | In-depth tutorials and best practices through real projects |
+| [JavaScript Mastery](https://www.youtube.com/@javascriptmastery) | Web development, React, Next.js | Project-based tutorials to master modern web development |
+| [ByteGrad](https://www.youtube.com/@ByteGrad) | Next.js, frontend, best practices | Clean, structured tutorials and professional frontend techniques |
+| [Web Dev Cody](https://www.youtube.com/@WebDevCody) | Frontend, React, development tips | In-depth tutorials and best practices through real projects |
 Bonus
 | [Programmers Are Also Human](https://www.youtube.com/@programmersarealsohuman5909) | Dev humor, work culture | Satirical yet relatable content |
 
