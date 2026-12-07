@@ -31,6 +31,7 @@
 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | Engineering culture, systems design | Analysis of real-world software engineering practices |
 | [Martin Fowler](https://martinfowler.com/) | Architecture, refactoring, design patterns | Foundational essays on software design and methodology |
 | [CSS-Tricks](https://css-tricks.com/) | CSS, frontend, web design | Extensive guides and tutorials for styling and layout |
+| [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) | JavaScript, JSON numeric precision | Explains safe-integer limits, parsing precision loss and safe identifier representations |
 
 
 
